@@ -57,7 +57,7 @@
       api.nuget.org/v3-flatcontainer/microsoft.data.sqlclient/<版>/microsoft.data.sqlclient.nuspec
       で確認。2026-11-16）。
     -->
-    <PackageVersion Include="Microsoft.Data.SqlClient" Version="7.1.2" />
+    <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
     <PackageVersion Include="Microsoft.Data.Sqlite" Version="10.0.15" />
     <PackageVersion Include="Microsoft.Extensions.Diagnostics.Testing" Version="10.8.0" />
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.15" />
